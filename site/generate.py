@@ -393,8 +393,8 @@ def generate_html(entries: list[dict]) -> str:
       <nav class="nav">
         <span class="nav-brand">awesome-quant</span>
         <div class="nav-links">
-          <a href="https://github.com/wilsonfreitas/awesome-quant/blob/master/CONTRIBUTING.md" class="nav-submit">Submit a Project</a>
-          <a href="https://github.com/wilsonfreitas/awesome-quant">GitHub</a>
+          <a href="https://github.com/Metricshour/awesome-quant/blob/main/CONTRIBUTING.md" class="nav-submit">Submit a Project</a>
+          <a href="https://github.com/Metricshour/awesome-quant">GitHub</a>
           <button class="theme-toggle" aria-label="Toggle dark mode" title="Toggle dark mode">
             <svg class="icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></svg>
             <svg class="icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
@@ -404,7 +404,12 @@ def generate_html(entries: list[dict]) -> str:
       <div class="hero-content">
         <h1>Awesome Quant</h1>
         <p class="hero-subtitle">A curated list of insanely awesome libraries, packages and resources for Quants.</p>
-        <p class="hero-maintained">Maintained by <a href="https://github.com/wilsonfreitas">Wilson Freitas</a></p>
+        <p class="hero-maintained">Maintained by <a href="https://github.com/wilsonfreitas">Wilson Freitas</a>
+        · Hosted by <a href="https://metricshour.github.io/">MetricsHour</a></p>
+        <p class="hero-maintained" style="margin-top:0.35rem;opacity:0.85;font-size:0.9rem">
+          Mirror of the community <a href="https://github.com/Metricshour/awesome-quant">awesome-quant</a> catalogue.
+          Also see <a href="https://metricshour.com/">metricshour.com</a> for live markets, macro, and SEC geographic revenue tools.
+        </p>
         <div class="hero-stats">
           <span class="stat"><strong>{total}</strong> projects</span>
           <span class="stat-sep"></span>
